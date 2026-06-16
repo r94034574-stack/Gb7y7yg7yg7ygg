@@ -1,0 +1,49 @@
+local b='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'
+function DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC(data) m=string.sub(data, 0, 55) data=data:gsub(m,'')
+
+data = string.gsub(data, '[^'..b..'=]', '') return (data:gsub('.', function(x) if (x == '=') then return '' end local r,f='',(b:find(x)-1) for i=6,1,-1 do r=r..(f%2^i-f%2^(i-1)>0 and '1' or '0') end return r; end):gsub('%d%d%d?%d?%d?%d?%d?%d?', function(x) if (#x ~= 8) then return '' end local c=0 for i=1,8 do c=c+(x:sub(i,i)=='1' and 2^(8-i) or 0) end return string.char(c) end)) end
+
+
+ 
+
+
+-- ==================== CONFIGURAÇÃO DA UI CUSTOMIZADA ====================
+IS_CUSTOM_UI_MODE = true
+CUSTOM_UI_MODE_DATA = {
+    Name = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('QOEUSVYEvAZyDhUhHaareSFNNWyvMNhDrQCjVsIZcyajIXHtgBwCJooY2FwIGN1dCBIdWI='),
+    Theme = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('KcRxSGaIdeaZwauNFxLwigKJbwYbVlbrmVAfqKppBtvmnmLNtoHYskXT3Jhbmdl'),
+    Logo = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('roYvjcSSsUdwuBloQMODkXqIlzSOcxqrWrwGrNngedkVDJwTcTMFCMlcmJ4YXNzZXRpZDovLzE0NjQwOTY0ODAx'),
+    Background = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('ORANLDsghWBjsIGuLyWTDSQdMcHNsCQKLKKARpblGRgmjIdvVNRFGmscmJ4YXNzZXRpZDovLzE0NjQwOTY0ODAx'),
+    YouTube = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('tWgaeNEehRAzCtBMANGvoPvphPFaIhqdnLGtFuFXdDkAJqePOoqNIrNcmFmYWVsazZu'),
+    Discord = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('dCvAzwPwjMwNRZfPOsscTOiNzxUVLjvoUdAtPfgVsPFzlpwerSdNwzadHRzOVByblJrcw=='),
+    WelcomeMessage = {DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('pqYTyvgJChRfmfAWlMZjUANhdtyIxPUqVdZxSAQsGWatSKZvQoMJRDhY2Fw'), DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('OEgjfhoBJsdDyehruNjETdeixkGQPcADvGnjRgyHMfABficeofKaQadcmFmYWVs')},
+    TrailIcon = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('PhLUROlsqhfPpUmGcWrgZvYoIWFvoFrgIgnCcsfOokyhgVshbNPnoTR8J+YnA=='),
+    ToggleIcon = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('NbpYERnnYsaeNVdNaVwmuTEJDZzgkdBulKQxQXHwsohoovatVOlfPtncmJ4YXNzZXRpZDovLzE0NjQwOTY0ODAx'),
+    CommunityIcon = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('cBgnnLJJFNUeCaRKWVFdHZNnzzoEwSTDkUBhlfxnJzMcfeJSwlEPpRjcmJ4YXNzZXRpZDovLzE0NjQwOTY0ODAx'),
+    Contributers = {DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('DajmpbJnuiMOzdrGkyIUjhkxFfKdmHxIJAZbIMDnwDNJPnpycDQngrwY2FwIGN1dA==')},
+    IntroText = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('byQjoUyVQPgMvTJZJjTFmKVQGFLzboiVsHGGnsECNBUHBRajPozySpHUHJlcGFyaW5nIHlvdXIgSFVCIGZvciBhbiBhbWF6aW5nIGV4cGVyaWVuY2Uu'),
+    GetKeyLink = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('AXSMOgArkTpkdiNQRYBRoDIdIXKQDLBhxpfPkbMCCJfUWZzVBAncVylaHR0cHM6Ly93b3JrLmluay8yRGRpL2NhcC1jdXQta2V5'),  -- Link do Work.ink adicionado aqui
+    TutorialLink = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('SfPafWNklzCUJyElyZtuySyQBHeaHBljMvswXdGvcAEqKLFIpuwlpoGaHR0cHM6Ly9ib20uc28vWHRvSTNG'),
+}
+
+-- ==================== SOBRESCREVE O SISTEMA DE KEY DO HOHO_H ====================
+-- Define o link do Work.ink diretamente no enviroment do exploit
+getgenv().KeyLink = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('HqEhNNyCyWZprmeisioBccobWyZvbGaKUjLrdmxERejQtlgFmGYtNuUaHR0cHM6Ly93b3JrLmluay8yRGRpL2NhcC1jdXQta2V5')
+getgenv().Key = DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('AbjFPxEkqGRwHZJHHbPiDEkeHempJjefzQHcjXSgFLpshiwNPHKeMzJcGFzdGVmeTEwMQ==') -- Esta continua sendo a chave final que o usuário deve colocar
+
+getgenv().GetKey = function()
+    return DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('VCseTUleKixqfxOxGLHjGrVwhxIuyEAYsqOQHBRpPvYdxnrdzVtonWIaHR0cHM6Ly93b3JrLmluay8yRGRpL2NhcC1jdXQta2V5') -- Retorna o link quando o script pedir o link da key
+end
+
+getgenv().CheckKey = function(enteredKey)
+    -- Se você quiser que o script aceite APENAS a chave DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('AdRqetNDONEupgbtqBTsZuabutFdSAvOCEtsJHYaWpgOONExjBrGHLTcGFzdGVmeTEwMQ==')
+    if enteredKey == DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('QxTxNgDePWeMZfAhkJesGfnpJGmFimIzyLroKEXkrAUkdsYWrPAZHUjcGFzdGVmeTEwMQ==') then
+        return true
+    else
+        return false
+    end
+end
+
+-- ==================== CARREGA O HOHO_H DIRETAMENTE ====================
+loadstring(game:HttpGet(DHQMCHxahuSmFTRITZpjWuhmkmYuLjZTLGEtxKvSAUeveeorigaTthNbSNufpNXMpBlPAVwqnqOKSKRkC('NQXMzVsHGrhnMFQmvzdWikaKOIqncVEzaDIkikQSEVeLxcfCErIpBhtaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2Fjc3UxMjMvSE9IT19IL21haW4vTG9hZGluZ19VSQ==')))()
+    
